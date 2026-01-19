@@ -1,0 +1,1 @@
+export const baseurl =" https://resume-bulder-with-reactbe.onrender.com"
